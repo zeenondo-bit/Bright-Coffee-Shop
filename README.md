@@ -57,7 +57,7 @@ Bright-Coffee-Shop/
 ├── 1.Project Description & Raw Data/   # Case study brief and raw transaction data (CSV)
 ├── 2.Project Planning/                 # Miro process flow, Canva project timeline
 ├── 3.Data Processing/                  # Databricks SQL code + Excel output
-└── 4.Project Presentatio/              # Final presentation + Excel, Power BI, Looker Studio and Lovable dashboards
+└── 4.Project Presentation/             # Final presentation + Excel, Power BI, Looker Studio and Lovable dashboards
 ```
 
 ## Author
